@@ -1,0 +1,15 @@
+# Duplicate screenshots (identical to 145 and 147)
+Screenshot (146).png
+Screenshot (148).png
+
+# Simulation outputs
+*.vcd
+*.vvp
+*.out
+a.out
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
